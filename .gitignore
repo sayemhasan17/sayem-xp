@@ -1,6 +1,7 @@
 # secrets and local-only files
 ADMIN-PASSWORD.txt
 .env*
+!.env.example
 .vercel/
 node_modules/
 .DS_Store

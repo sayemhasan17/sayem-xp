@@ -58,18 +58,50 @@ docs/            design notes
 
 ## Run it locally
 
+You need [Node.js 22](https://nodejs.org/) or newer.
+
 ```bash
 cd site
-node dev/server.mjs        # http://127.0.0.1:7500  (room at /room, admin at /admin)
+npm install
+npm run dev
 ```
 
-No install step for the front end. Useful query flags: `/?desktop` skips boot and login, `/?open=resume` (or `projects`, `music`, `snake`, `typer` ...) opens a window directly.
+Open `http://127.0.0.1:7500`. The room is at `/room` and the admin page is at `/admin`.
 
-## Hosting
+For local development, copy `.env.example` to `.env.local` only if you want to test a password, Blob storage, email, or Spotify features. You can run the complete public page without that file. The local server prints the default development password and random session secret when they are not configured.
 
-Vercel: static files plus functions in `site/api`. One JSON document per data type is kept in Vercel Blob (site content, recruiter links, guestbook, visits). Environment variables: `ADMIN_PASSWORD`, `SESSION_SECRET`, `BLOB_READ_WRITE_TOKEN`; optional `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM`, `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`.
+Useful query flags:
+- `/?desktop` skips boot and login.
+- `/?open=resume` opens the resume window.
+- `/?open=projects` opens the projects window.
+- `/?open=music` opens the music player.
+- `/?open=snake` opens the Snake game.
 
-Project media is not stored here. Projects are public Playbook pages embedded by link; the site keeps only a small thumbnail per project.
+## Host on Vercel
+
+1. Upload this repository to GitHub.
+2. Sign in to [Vercel](https://vercel.com/) with GitHub.
+3. Choose **Add New → Project**, then select this repository.
+4. Set **Root Directory** to `site`.
+5. Keep the framework preset as **Other**.
+6. Add these environment variables in Vercel:
+
+| Variable | Needed for |
+|---|---|
+| `ADMIN_PASSWORD` | Password for `/admin` |
+| `SESSION_SECRET` | Secure admin login sessions |
+| `BLOB_READ_WRITE_TOKEN` | Saving site, guestbook, recruiter-link, and visit data |
+| `RESEND_API_KEY` | Sending contact-form email |
+| `CONTACT_TO` | Email address that receives contact-form messages |
+| `CONTACT_FROM` | Verified sender address used by Resend |
+| `SPOTIFY_CLIENT_ID` | Spotify music integration |
+| `SPOTIFY_CLIENT_SECRET` | Spotify music integration |
+
+`ADMIN_PASSWORD`, `SESSION_SECRET`, and `BLOB_READ_WRITE_TOKEN` should be set for a working published admin area. The remaining variables are optional. Never upload real secrets to GitHub.
+
+Vercel will serve the files in `site/` as a static site and run `site/api/*.js` as serverless functions. One JSON document per data type is kept in Vercel Blob. Project media is not stored here; projects use public Playbook pages and a small thumbnail.
+
+After deployment, open `/admin` and sign in with `ADMIN_PASSWORD`.
 
 ## Rebuilding the room
 

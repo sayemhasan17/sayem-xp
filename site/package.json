@@ -4,10 +4,12 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": "24.x"
+    "node": "22.x"
   },
   "scripts": {
-    "dev": "node dev/server.mjs"
+    "dev": "node dev/server.mjs",
+    "build": "node -e \"console.log('Static site: no build step required')\"",
+    "start": "node dev/server.mjs"
   },
   "dependencies": {
     "@vercel/blob": "2.9.0"
