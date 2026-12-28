@@ -61,8 +61,8 @@
     "Demo shopping bag (localStorage)"
    ],
    "github": "https://github.com/sayemhasan17/loopwell",
-   "liveUrl": "",
-   "url": "",
+   "liveUrl": "https://loopwell-run.vercel.app/",
+   "url": "https://loopwell-run.vercel.app/",
    "type": "page",
    "cover": "",
    "visible": true
