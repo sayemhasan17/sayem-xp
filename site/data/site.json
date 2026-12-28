@@ -1,0 +1,71 @@
+{
+ "settings": {
+  "displayName": "Sayem Hasan",
+  "nickname": "Sayem",
+  "role": "Web Developer · Computer Science Undergraduate",
+  "location": "Dhaka-1207, Bangladesh",
+  "about": "Computer Science undergraduate at BRAC University with hands-on experience building responsive websites and interactive web applications using JavaScript, TypeScript, React, HTML, CSS, WebGL2, and Python.",
+  "contactEmail": "imsayem678@gmail.com",
+  "phone": "01704040351",
+  "github": "https://github.com/sayemhasan17",
+  "linkedin": "https://www.linkedin.com/in/sayem-hasan-a32525252/",
+  "resumePdfUrl": "/data/Sayem_Hasan_CV.pdf",
+  "spotifyPlaylist": "https://open.spotify.com/playlist/6rmbRweMbmm9Ne6DOQiwm6",
+  "featured": "ravel-website"
+ },
+ "projects": [
+  {
+   "id": "ravel-website",
+   "title": "RAVEL — Knitwear Storefront Website",
+   "category": "Web Dev",
+   "year": "",
+   "description": "Responsive storefront website for a knitwear brand with scroll-driven product presentation, interactive product selection, and a shopping cart with localStorage persistence.",
+   "tech": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vite",
+    "Canvas",
+    "localStorage"
+   ],
+   "features": [
+    "Scroll-driven product presentation",
+    "Interactive product selection",
+    "Shopping cart with browser-based persistence"
+   ],
+   "github": "https://github.com/sayemhasan17/ravel-website",
+   "liveUrl": "https://ravel-website-one.vercel.app/",
+   "url": "https://ravel-website-one.vercel.app/",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  },
+  {
+   "id": "loopwell",
+   "title": "LOOPWELL — Interactive Crochet Bouquet Store Demo",
+   "category": "Web Dev",
+   "year": "",
+   "description": "Demo e-commerce website for a handmade crochet bouquet business featuring an interactive bouquet showcase, bouquet customisation, and a demo shopping bag using browser localStorage.",
+   "tech": [
+    "HTML",
+    "CSS",
+    "TypeScript",
+    "WebGL2",
+    "Vite",
+    "localStorage",
+    "Vercel"
+   ],
+   "features": [
+    "Interactive bouquet showcase",
+    "Bouquet customisation",
+    "Demo shopping bag (localStorage)"
+   ],
+   "github": "https://github.com/sayemhasan17/loopwell",
+   "liveUrl": "",
+   "url": "",
+   "type": "page",
+   "cover": "",
+   "visible": true
+  }
+ ]
+}
