@@ -2,6 +2,10 @@
 
 A portfolio you walk into. The page opens on a 3D bedroom at dusk; click the old computer and the camera pushes in until the CRT fills the view, where a Windows-XP-style desktop (built in three.js) holds the résumé, projects, music, games and a guestbook.
 
+live site -https://sayem-xp-site.vercel.app/room
+live computer only-https://sayem-xp-site.vercel.app/
+
+
 Portfolio of **Sayem Hasan** (Front-End Web Developer · Computer Science Student).
 
 ![The room](media/snapshots/26-web-moody-lights-low.jpg)
